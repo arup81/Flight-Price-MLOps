@@ -1,0 +1,21 @@
+{
+    "missing_columns": [],
+    "duplicate_rows": 0,
+    "missing_values": {
+        "travelCode": 0,
+        "userCode": 0,
+        "from": 0,
+        "to": 0,
+        "flightType": 0,
+        "price": 0,
+        "time": 0,
+        "distance": 0,
+        "agency": 0,
+        "date": 0
+    },
+    "shape": [
+        271888,
+        10
+    ],
+    "is_valid": true
+}

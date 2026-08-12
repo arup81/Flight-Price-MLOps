@@ -1,0 +1,15 @@
+artifact_uri: file:///D:/Arup/AI_ML/LABMENTIX/Project%20Work/Final_Project/Submission_260813/Flight-Price-MLOps/mlruns/813580973945121585/1cbdb4beb0e54777aed596bac13fcf47/artifacts
+end_time: 1785332884682
+entry_point_name: ''
+experiment_id: '813580973945121585'
+lifecycle_stage: active
+run_id: 1cbdb4beb0e54777aed596bac13fcf47
+run_name: dashing-snail-268
+run_uuid: 1cbdb4beb0e54777aed596bac13fcf47
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1785332879484
+status: 3
+tags: []
+user_id: Administrator

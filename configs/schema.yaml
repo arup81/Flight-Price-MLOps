@@ -1,0 +1,13 @@
+columns:
+  - travelCode
+  - userCode
+  - from
+  - to
+  - flightType
+  - price
+  - time
+  - distance
+  - agency
+  - date
+
+target_column: price

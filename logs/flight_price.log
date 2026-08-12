@@ -1,0 +1,18 @@
+2026-07-28 10:05:24,815 | INFO | FlightPricePrediction | Logger started successfully
+2026-07-28 10:13:21,466 | INFO | FlightPricePrediction | Starting Data Ingestion
+2026-07-28 10:13:21,701 | INFO | FlightPricePrediction | Dataset Loaded Successfully
+2026-07-28 10:13:22,616 | INFO | FlightPricePrediction | Dataset Saved into Artifacts
+2026-07-28 10:26:14,912 | INFO | FlightPricePrediction | Starting Data Ingestion
+2026-07-28 10:26:15,128 | INFO | FlightPricePrediction | Dataset Loaded Successfully
+2026-07-28 10:26:16,033 | INFO | FlightPricePrediction | Dataset Saved into Artifacts
+2026-07-28 10:26:16,034 | INFO | FlightPricePrediction | Starting Data Validation
+2026-07-28 10:26:16,165 | INFO | FlightPricePrediction | Validation Completed
+2026-07-28 10:35:39,099 | INFO | FlightPricePrediction | Starting Data Ingestion
+2026-07-28 10:35:39,314 | INFO | FlightPricePrediction | Dataset Loaded Successfully
+2026-07-28 10:35:40,216 | INFO | FlightPricePrediction | Dataset Saved into Artifacts
+2026-07-28 10:35:40,224 | INFO | FlightPricePrediction | Starting Data Validation
+2026-07-28 10:35:40,343 | INFO | FlightPricePrediction | Validation Completed
+2026-07-29 07:13:23,498 | INFO | FlightPricePrediction | Starting Data Ingestion
+2026-07-29 07:13:23,728 | INFO | FlightPricePrediction | Dataset Loaded Successfully
+2026-07-29 07:13:24,639 | INFO | FlightPricePrediction | Dataset Saved into Artifacts
+2026-07-29 07:13:24,639 | INFO | FlightPricePrediction | Preprocessor Created Successfully

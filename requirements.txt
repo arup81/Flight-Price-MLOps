@@ -1,0 +1,9 @@
+fastapi==0.140.13
+joblib==1.5.3
+mlflow==2.22.0
+mlflow_skinny==2.22.0
+mlflow_tracing==3.14.0
+pandas==2.2.3
+pydantic==2.13.4
+PyYAML==6.0.3
+scikit_learn==1.6.1
