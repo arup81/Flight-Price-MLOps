@@ -1,0 +1,16 @@
+artifact_uri: file:///D:/Arup/AI_ML/LABMENTIX/Project Work/Final_Project/Submission_260813/Flight-Price-MLOps/mlruns/710284583017867458/d497727736254779ad4e033b84751bfb/artifacts
+deleted_time: 1786551256885
+end_time: 1786543677176
+entry_point_name: ''
+experiment_id: '710284583017867458'
+lifecycle_stage: deleted
+run_id: d497727736254779ad4e033b84751bfb
+run_name: Flight-Price-RandomForest
+run_uuid: d497727736254779ad4e033b84751bfb
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1786543677005
+status: 4
+tags: []
+user_id: Administrator

@@ -1,0 +1,16 @@
+artifact_uri: file:///D:/Arup/AI_ML/LABMENTIX/Project Work/Final_Project/Submission_260813/Flight-Price-MLOps/mlruns/710284583017867458/8e4663a22e674e67ba973dca6196a1c3/artifacts
+deleted_time: 1786552864503
+end_time: 1786544638022
+entry_point_name: ''
+experiment_id: '710284583017867458'
+lifecycle_stage: deleted
+run_id: 8e4663a22e674e67ba973dca6196a1c3
+run_name: Flight-Price-Prediction-Test
+run_uuid: 8e4663a22e674e67ba973dca6196a1c3
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1786544637821
+status: 3
+tags: []
+user_id: Administrator

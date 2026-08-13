@@ -1,0 +1,1 @@
+{"input": {"time": 1.76, "distance": 676.53, "from": "Recife (PE)", "to": "Florianopolis (SC)", "flightType": "firstClass", "agency": "FlyingDrops"}, "output": {"predicted_price": 1434.38}}

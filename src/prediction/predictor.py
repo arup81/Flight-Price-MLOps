@@ -1,25 +1,36 @@
-import pandas as pd
+import mlflow
 
 from src.prediction.model_loader import ModelLoader
-from src.exception.exception import FlightPriceException
-import sys
 
 
 class FlightPricePredictor:
 
     def __init__(self):
-        self.model = ModelLoader.load_model()
+        # Load your existing trained pipeline
+        self.pipeline = ModelLoader.load_model()
 
-    def predict(self, input_data: dict):
+        # Your pipeline contains:
+        # preprocessor
+        # regressor
+        self.preprocessor = self.pipeline.named_steps["preprocessor"]
+        self.model = self.pipeline.named_steps["regressor"]
 
-        try:
+    @mlflow.trace(name="preprocess_input")
+    def preprocess(self, data):
+        return self.preprocessor.transform(data)
 
-            df = pd.DataFrame([input_data])
+    @mlflow.trace(name="model_prediction")
+    def model_prediction(self, data):
+        return self.model.predict(data)
 
-            prediction = self.model.predict(df)
+    @mlflow.trace(name="flight_price_prediction")
+    def predict(self, data):
 
-            return float(prediction[0])
+        # Step 1: preprocessing
+        processed_data = self.preprocess(data)
 
-        except Exception as e:
+        # Step 2: prediction
+        prediction = self.model_prediction(processed_data)
 
-            raise FlightPriceException(e, sys)
+        # Return single prediction
+        return float(prediction[0])

@@ -1,0 +1,16 @@
+artifact_uri: file:///D:/Arup/AI_ML/LABMENTIX/Project Work/Final_Project/Submission_260813/Flight-Price-MLOps/mlruns/710284583017867458/7c389a381a2c4d84b4ae7e1a6ffcdad4/artifacts
+deleted_time: 1786552950013
+end_time: 1786551799580
+entry_point_name: ''
+experiment_id: '710284583017867458'
+lifecycle_stage: deleted
+run_id: 7c389a381a2c4d84b4ae7e1a6ffcdad4
+run_name: Flight-Price-Model-Evaluation
+run_uuid: 7c389a381a2c4d84b4ae7e1a6ffcdad4
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1786551799505
+status: 3
+tags: []
+user_id: Administrator
